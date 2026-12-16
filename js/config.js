@@ -249,8 +249,8 @@ const CONFIG = {
             // Source: https://www.investing.com/commodities/palm-oil
             // Feb 2026: Indonesian govt CPO reference price ~$995/MT
             // Source: https://palmoilmagazine.com/
-            yesterdayClose: 391.76,         // previous close
-            today: 384.49,                  // Bursa FCPO May-26 settlement (Mar 12)
+            yesterdayClose: 384.71,         // previous close
+            today: 386.25,                  // Bursa FCPO May-26 settlement (Mar 12)
             avgThisMonth: null,              // Mar 2026 — no exchange ticker on Yahoo Finance
             avgLastMonth: 995.00,            // Feb 2026: Indonesian govt CPO reference price
             avgYTD: 1000.00,                 // (Jan $1,004 + Feb $995) / 2
@@ -387,12 +387,12 @@ const CONFIG = {
         {
             group: 'Edible Oils',
             name: 'Crude Palm Oil (CPO)',
-            price: 384.49,          // auto-updated 2026-12-15
-            prevPrice: 391.76,      // previous: 374.68
+            price: 386.25,          // auto-updated 2026-12-16
+            prevPrice: 384.71,      // previous: 370.05
             unit: 'USD/MT',
             sourceName: 'Investing.com',
             sourceUrl: 'https://www.investing.com/commodities/palm-oil-usd',
-            dataDate: '2026-12-15',
+            dataDate: '2026-12-16',
             avgThisMonth: null,
             avgLastMonth: 995.00,
             avgYTD: 1000.00,
